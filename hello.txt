@@ -4,7 +4,11 @@ creating a new branch is quick & simple
 
 creating a new branch is quick AND simple
 
+<<<<<<< HEAD
 this is an apple for my mother
 
+=======
+gift is a apple apple 
+>>>>>>> issue-101
 
 
